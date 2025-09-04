@@ -2,7 +2,7 @@
 
 Even if you do not have the time and/or skills to contribute to Chummer5a in any other way, you can always help out by reporting bugs and crashes. After all, we cannot fix a bug that we do not know about.
 
-You can submit bugs and crashes to [Chummer5a's GitHub issues page](https://github.com/Codemuncher/Chummer6th/issues), which can also be quickly visited from within the Chummer5a program through `Help > Issue Tracker`. To make sure bugs and crashes are fixed quickly, here are additional steps you can take:
+You can submit bugs and crashes to [Chummer6th's GitHub issues page](https://github.com/Codemuncher/Chummer6th/issues), which can also be quickly visited from within the Chummer5a program through `Help > Issue Tracker`. To make sure bugs and crashes are fixed quickly, here are additional steps you can take:
 
 * Make sure that you write specifically about the bug you experienced, not about any guesswork you did afterwards. Jumping to conclusions or following faulty assumptions can very easily lead us devs astray, so unless you can specifically point to a section of the source code that is at fault, only report what you can see. For example, if a value is not what it should be, that is what you should report as a bug, not any guesses or assumptions of why you think that value would not be what it should be.
 * Make sure that you are using the latest version of Chummer5a, either on [the stable branch](https://github.com/chummer5a/chummer5a/releases/latest) or [the nightly branch](https://github.com/chummer5a/chummer5a/releases). It's possible that the bug/crash you encountered has already been fixed, you just haven't been using the fixed version of the program.
