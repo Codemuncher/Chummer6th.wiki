@@ -1,4 +1,4 @@
-#Welcome to the chummer6th wiki! Anyone can edit this! If your here your probably interested in Shadowrun 6th edition and wanting use the latest in the line of Chummer applications to build your character.  Well your in the right place 
+# Welcome to the chummer6th wiki! Anyone can edit this! If your here your probably interested in Shadowrun 6th edition and wanting use the latest in the line of Chummer applications to build your character.  Well your in the right place 
 
 # Installation
 Head over to the [releases](https://github.com/chummer5a/chummer5a/releases) page and download the latest release. Unzip to a folder and run Chummer5.exe. If Windows complains that you do not have the proper version of .NET Framework installed, download and install [the .NET Framework 4.8 Redistributable](https://support.microsoft.com/en-us/topic/microsoft-net-framework-4-8-offline-installer-for-windows-9d23f658-3b97-68ab-d013-aa3c3e7495e0); this will come pre-installed on most modern versions of Windows, so you usually will not need to worry about this step.
